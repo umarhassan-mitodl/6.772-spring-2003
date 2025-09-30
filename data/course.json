@@ -1,0 +1,57 @@
+{
+  "term": "Spring",
+  "year": "2003",
+  "level": [
+    "Graduate"
+  ],
+  "topics": [
+    [
+      "Engineering",
+      "Materials Science and Engineering",
+      "Electronic Materials"
+    ],
+    [
+      "Engineering",
+      "Electrical Engineering",
+      "Electronics"
+    ],
+    [
+      "Science",
+      "Physics",
+      "Condensed Matter Physics"
+    ]
+  ],
+  "legacy_uid": "de540ccb-471f-9db7-ecca-ea20b1752c73",
+  "instructors": {
+    "content": [
+      "d7d851c4-00a9-b5d5-cd43-6265fe7c68f2"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "3a3931b8-c2f2-cbf7-bb2b-4b80e96fc1d2",
+    "website": "6-772-compound-semiconductor-devices-spring-2003"
+  },
+  "course_title": "Compound Semiconductor Devices",
+  "hide_download": true,
+  "course_description": "This course outlines the physics, modeling, application, and technology of compound semiconductors (primarily III-Vs) in electronic, optoelectronic, and photonic devices and integrated circuits. Topics include: properties, preparation, and processing of compound semiconductors; theory and practice of heterojunctions, quantum structures, and pseudomorphic strained layers; metal-semiconductor field effect transistors (MESFETs); heterojunction field effect transistors (HFETs) and bipolar transistors (HBTs); photodiodes, vertical-and in-plane-cavity laser diodes, and other optoelectronic devices.\n",
+  "department_numbers": [
+    "6"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "6.772",
+  "course_image_thumbnail": {
+    "content": "72669392-5e25-14b0-2c56-86e954d21bc1",
+    "website": "6-772-compound-semiconductor-devices-spring-2003"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [
+    "Lecture Notes",
+    "Projects with Examples",
+    "Problem Sets with Solutions"
+  ],
+  "site_uid": "9d166968-ee5c-4baa-8f0f-85865dd5b979",
+  "site_short_id": "6.772-spring-2003",
+  "site_url_path": "courses/6-772-compound-semiconductor-devices-spring-2003",
+  "title": "Course Metadata"
+}
